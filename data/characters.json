@@ -2,7 +2,9 @@
   {
     "name": "Ainz Ooal Gown [Ruler of Nazarick]",
     "image": "assets/images/[Ruler of Nazarick] Ainz Ooal Gown.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -16,7 +18,9 @@
   {
     "name": "Albedo [Pure-White Devil]",
     "image": "assets/images/[Pure-White Devil] Albedo.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -30,7 +34,9 @@
   {
     "name": "Allioni Member [Beard of the Mountain Cat]",
     "image": "assets/images/[Beard of the Mountain Cat] Member Allioni.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -44,7 +50,9 @@
   {
     "name": "Alpha First Member [Shadow Garden]",
     "image": "assets/images/[Shadow Garden] First Member Alpha.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -58,7 +66,9 @@
   {
     "name": "Anghalhad Brave Girl [A New Adventure]",
     "image": "assets/images/[A New Adventure] Brave Girl Anghalhad.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -72,7 +82,9 @@
   {
     "name": "Anghalhad Brave Girl [Sweet Temptation]",
     "image": "assets/images/[Sweet Temptation] Brave Girl Anghalahad.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -86,7 +98,9 @@
   {
     "name": "Aqua Water Goddess [Arch Priest]",
     "image": "assets/images/[Arch Priest] Water Goddess Aqua.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -100,7 +114,9 @@
   {
     "name": "Arden Holy Knight [The Pleiades of the Azure Sky]",
     "image": "assets/images/[The Pleiades of the Azure Sky] Holy Knight Arden.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -114,7 +130,9 @@
   {
     "name": "Arthur Excalibur [Chosen King]",
     "image": "assets/images/[Chosen King] Excalibur Arthur.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -128,7 +146,9 @@
   {
     "name": "Arthur Excalibur [Will of the Holy Sword]",
     "image": "assets/images/[Will of the Holy Sword] Excalibur Arthur.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -142,7 +162,9 @@
   {
     "name": "Arthur New King [Light of Hope]",
     "image": "assets/images/[Light of Hope] New King Arthur.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -156,7 +178,9 @@
   {
     "name": "Arthur New King [Camelot's Sword]",
     "image": "assets/images/[Camelot's Sword] New King Arthur.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -170,7 +194,9 @@
   {
     "name": "Arthur Adventurer [King of Prophecies]",
     "image": "assets/images/[King of Prophecies] Adventurer Arthur.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -184,7 +210,9 @@
   {
     "name": "Arthur New King [Destined Heir]",
     "image": "assets/images/[Destined Heir] New King Arthur.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -198,7 +226,9 @@
   {
     "name": "Arthur Chaos [Broken Balance]",
     "image": "assets/images/[Broken Balance] Chaos Arthur.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "human"
     ],
@@ -212,7 +242,9 @@
   {
     "name": "Athena Asamiya [KOF '98]",
     "image": "assets/images/[KOF '98] Asamiya Athena.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -226,7 +258,9 @@
   {
     "name": "Baldr God of Light [Hideen Glimmer]",
     "image": "assets/images/[Hidden Glimmer] God of Light Baldr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -240,7 +274,9 @@
   {
     "name": "Ban Transcendence [The Seven Deadly Sins]",
     "image": "assets/images/[The Seven Deadly Sins] Transcendence Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -254,7 +290,9 @@
   {
     "name": "Ban Transcendent [Helping Hands]",
     "image": "assets/images/[Helping Hands] Transcendent Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -268,7 +306,9 @@
   {
     "name": "Ban Purgatory [Undead Survivor]",
     "image": "assets/images/[Undead Survivor] Purgatory Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -282,7 +322,9 @@
   {
     "name": "Ban Brawler [Ragnarok]",
     "image": "assets/images/[Ragnarok] Brawler Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -296,7 +338,9 @@
   {
     "name": "Ban Brawler [Snatch]",
     "image": "assets/images/[Snatch] Brawler Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -310,7 +354,9 @@
   {
     "name": "Ban Brawler [Outlaw]",
     "image": "assets/images/[Outlaw] Brawler Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -324,7 +370,9 @@
   {
     "name": "Ban Prisoner [Undead]",
     "image": "assets/images/[Undead] Prisoner Ban.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -338,7 +386,9 @@
   {
     "name": "Ban Adventurer [The Fox Sin of Greed]",
     "image": "assets/images/[The Fox Sin of Greed] Adventurer Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -352,7 +402,9 @@
   {
     "name": "Ban Adventurer [Nunchaku]",
     "image": "assets/images/[Nunchaku] Adventurer Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -366,7 +418,9 @@
   {
     "name": "Ban Adventurer [Ale Collector]",
     "image": "assets/images/[Ale Collector] Adventurer Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -380,7 +434,9 @@
   {
     "name": "Beatrice Caretaker of the Forbidden Library [ReZero]",
     "image": "assets/images/[ReZero] Caretaker of the Forbidden Library Beatrice.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -394,7 +450,9 @@
   {
     "name": "Bellion Captain [The Six Knights of Black]",
     "image": "assets/images/[The Six Knights of Black] Captain Bellion.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -408,7 +466,9 @@
   {
     "name": "Benimaru [Kijin]",
     "image": "assets/images/[Kijin] Benimaru.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -422,7 +482,9 @@
   {
     "name": "Beru Predator [Army of Shadows]",
     "image": "assets/images/[Army of Shadows] Predator Beru.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -436,7 +498,9 @@
   {
     "name": "Beta Second Member [Shadow Garden]",
     "image": "assets/images/[Shadow Garden] Second Member Beta.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -450,7 +514,9 @@
   {
     "name": "Brunhild Princess [Guardian of Battlefield]",
     "image": "assets/images/[Guardian of Battlefield] Princess Brynhildr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -464,7 +530,9 @@
   {
     "name": "Brunhild Princess [Bride of the Snow Country]",
     "image": "assets/images/[Bride of the Snow Country] Princess Brunhild.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -478,7 +546,9 @@
   {
     "name": "Cain Knight of Danafor [Burning Ember]",
     "image": "assets/images/[Burning Ember] Knight of Danafor Cain.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -492,7 +562,9 @@
   {
     "name": "Camila Guardian Deity [Executor of Darkness]",
     "image": "assets/images/[Executor of Darkness] Guardian Deity Camila.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -506,7 +578,9 @@
   {
     "name": "Camila Guardian Deity [Heart of the Beast]",
     "image": "assets/images/[Heart of the Beast] Guardian Deity Camila.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -520,7 +594,9 @@
   {
     "name": "Camila Guardian Deity [Hybrid Instinct]",
     "image": "assets/images/[Hybrid Instinct] Guardian Deity Camila.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -534,7 +610,9 @@
   {
     "name": "Cha Hae-In The Dancer [S-Rank Hunter]",
     "image": "assets/images/[S-Rank Hunter] The Dancer Cha Hae-In.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -548,7 +626,9 @@
   {
     "name": "Chandler Magician [Pacifier Fiend]",
     "image": "assets/images/[Pacifier Fiend] Magician Chandler.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -562,7 +642,9 @@
   {
     "name": "Highest-Ranking Demon Chandler [Origin Fragment]",
     "image": "assets/images/[Origin Fragment] Highest-Ranking Demon Chandler.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -576,7 +658,9 @@
   {
     "name": "Chandler Mage [Ancient Demon]",
     "image": "assets/images/[Ancient Demon] Mage Chandler.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -590,7 +674,9 @@
   {
     "name": "Cocytus [Guardian of the Glacier]",
     "image": "assets/images/[Guardian of the Glacier] Cocytus.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -604,7 +690,9 @@
   {
     "name": "Cusack Dual Swordsman [Napping Reaper]",
     "image": "assets/images/[Napping Reaper] Dual Swordsman Cusack.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -618,7 +706,9 @@
   {
     "name": "Cusack Highest-Ranking Demon [Origin Fragment]",
     "image": "assets/images/[Origin Fragment] Highest-Ranking Demon Cusack.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -632,7 +722,9 @@
   {
     "name": "Darkness Knight [Crusader]",
     "image": "assets/images/[Crusader] Knight Darkness.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -646,7 +738,9 @@
   {
     "name": "Deathpierce Holy Knight [The Pleiades of the Azure Sky]",
     "image": "assets/images/[The Pleiades of the Azure Sky] Holy Knight Deathpierce.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -660,7 +754,9 @@
   {
     "name": "Demiurge [Creator of the Blazing Inferno]",
     "image": "assets/images/[Creator of the Blazing Inferno] Demiurge.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -674,7 +770,9 @@
   {
     "name": "Demon King Tyrant [The Ruler]",
     "image": "assets/images/[The Ruler] Tyrant Demon King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -688,7 +786,9 @@
   {
     "name": "Demon King Oppressor [Incomplete Control]",
     "image": "assets/images/[Incomplete Control] Oppressor Demon King.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "demon"
     ],
@@ -702,7 +802,9 @@
   {
     "name": "Denzel Captain [The Pleiades of the Azure Sky]",
     "image": "assets/images/[The Pleiades of the Azure Sky] Captain Denzel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -716,7 +818,9 @@
   {
     "name": "Deldry Holy Knight [The Pleiades of the Azure Sky]",
     "image": "assets/images/[The Pleiades of the Azure Sky] Holy Knight Deldry.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -730,7 +834,9 @@
   {
     "name": "Derieri of Purity [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Derieri of Purity.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -744,7 +850,9 @@
   {
     "name": "Derieri of Purity [Elite Demon]",
     "image": "assets/images/[Elite Demon] Derieri of Purity.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -758,7 +866,9 @@
   {
     "name": "Derieri of Purity [Sweet Temptation]",
     "image": "assets/images/[Sweet Temptation] Derieri of Purity.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -772,7 +882,9 @@
   {
     "name": "Diane Holy Knight [The Serpent Sin of Envy]",
     "image": "assets/images/[The Serpent Sin of Envy] Holy Knight Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -786,7 +898,9 @@
   {
     "name": "Diane Mercenary [Heart of the Land]",
     "image": "assets/images/[Heart of the Land] Mercenary Diane.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "giant"
     ],
@@ -800,7 +914,9 @@
   {
     "name": "Diane Holy Knight [The Seven Deadly Sins]",
     "image": "assets/images/[The Seven Deadly Sins] Holy Knight Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -814,7 +930,9 @@
   {
     "name": "Diane Fighter [Matrona]",
     "image": "assets/images/[Matrona] Fighter Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -828,7 +946,9 @@
   {
     "name": "Diane Fighter [Kungfu Master]",
     "image": "assets/images/[Kungfu Master] Fighter Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -842,7 +962,9 @@
   {
     "name": "Diane Fighter [Creation]",
     "image": "assets/images/[Creation] Fighter Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -856,7 +978,9 @@
   {
     "name": "Diane Holy Knight [Eternal Promise]",
     "image": "assets/images/[Eternal Promise] Holy Knight Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -870,7 +994,9 @@
   {
     "name": "Diane Blessing of Earth [Ragnarok]",
     "image": "assets/images/[Ragnarok] Blessing of Earth Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -884,7 +1010,9 @@
   {
     "name": "Diane Will of protection [Halloween]",
     "image": "assets/images/[Halloween] Will of protection Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -898,7 +1026,9 @@
   {
     "name": "Diane Queen [Waves of the Earth]",
     "image": "assets/images/[Waves of the Earth] Queen Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -912,7 +1042,9 @@
   {
     "name": "Diane Queen [Messenger of Love]",
     "image": "assets/images/[Messenger of Love] Queen Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -926,7 +1058,9 @@
   {
     "name": "Diane Blessing of the Earth [Beach Guardian]",
     "image": "assets/images/[Beach Guardian] Blessing of the Earth Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -940,7 +1074,9 @@
   {
     "name": "Diane Blessing of the Earth [Shining Wish]",
     "image": "assets/images/[Shining Wish] Blessing of the Earth Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -954,7 +1090,9 @@
   {
     "name": "Diane Fighter [Bubbly Classmate]",
     "image": "assets/images/[Bubbly Classmate] Fighter Diane.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -968,7 +1106,9 @@
   {
     "name": "Dogedo Holy Knight [The Pleiades of the Azure Sky]",
     "image": "assets/images/[The Pleiades of the Azure Sky] Holy Knight Dogedo.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -982,7 +1122,9 @@
   {
     "name": "Dreyfus Grandmaster [Omen of Chaos]",
     "image": "assets/images/[Omen of Chaos] Grandmaster Dreyfus.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -996,7 +1138,9 @@
   {
     "name": "Dreyfus Grandmaster [Break]",
     "image": "assets/images/[Break] Grandmaster Dreyfus.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -1010,7 +1154,9 @@
   {
     "name": "Drole of Patience [Elite Demon]",
     "image": "assets/images/[Elite Demon] Drole of Patience.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -1024,7 +1170,9 @@
   {
     "name": "Drole of Patience [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Drole of Patience.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -1038,7 +1186,9 @@
   {
     "name": "Drole of Patience [Great Warrior]",
     "image": "assets/images/[Great Warrior] Drole of Patience.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -1052,7 +1202,9 @@
   {
     "name": "Eastin Noblesse [Ruler of Stormy Seas]",
     "image": "assets/images/[Ruler of Stormy Seas] Noblesse Eastin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1066,7 +1218,9 @@
   {
     "name": "Eastin Noblesse [Sunny Vacation]",
     "image": "assets/images/[Sunny Vacation] Noblesse Eastin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1080,7 +1234,9 @@
   {
     "name": "Eastin Noblesse [Tuner of Blue Sea]",
     "image": "assets/images/[Tuner of Blue Sea] Noblesse Eastin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1094,7 +1250,9 @@
   {
     "name": "Eastin of Authority [Empress of the Sea]",
     "image": "assets/images/[Empress of the Sea] Eastin of Authority.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1108,7 +1266,9 @@
   {
     "name": "Eastin of Authority [Empress of the Sea]",
     "image": "assets/images/[Spooky Party] Eastin of Authority.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1122,7 +1282,9 @@
   {
     "name": "Eastin of Authority [Deep Sea Explorer]",
     "image": "assets/images/[Deep Sea Explorer] Eastin of Authority.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1136,7 +1298,9 @@
   {
     "name": "Echidna Witch of Greed [ReZero]",
     "image": "assets/images/[ReZero] Witch of Greed Echidna.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1150,7 +1314,9 @@
   {
     "name": "Elaine Guardian [Fairy King's Forest]",
     "image": "assets/images/[Fairy King's Forest] Guardian Elaine.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1164,7 +1330,9 @@
   {
     "name": "Elaine Golden Wings [Fairy of Blessings]",
     "image": "assets/images/[Fairy of Blessings] Golden Wings Elaine.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1178,7 +1346,9 @@
   {
     "name": "Elaine Guardian [Halloween]",
     "image": "assets/images/[Halloween] Guardian Elaine.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1192,7 +1362,9 @@
   {
     "name": "Elaine Guardian [Sweet Temptation]",
     "image": "assets/images/[Sweet Temptation] Guardian Elaine.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1206,7 +1378,9 @@
   {
     "name": "Elaine Golden Wings [Scent of Spring]",
     "image": "assets/images/[Scent of Spring] Golden Wings Elaine.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1220,7 +1394,9 @@
   {
     "name": "Elaine [Fulfilled Promise]",
     "image": "assets/images/[Fulfilled Promise] Elaine.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1234,7 +1410,9 @@
   {
     "name": "Eleven [Stranger Things]",
     "image": "assets/images/[Stranger Things] Eleven.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1248,7 +1426,9 @@
   {
     "name": "Elizabeth & Meliodas [Light of the Holy War]",
     "image": "assets/images/[Light of the Holy War] Elizabeth & Meliodas.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "goddess",
       "demon"
@@ -1264,7 +1444,9 @@
   {
     "name": "Elizabeth Princess [Liones]",
     "image": "assets/images/[Liones] Princess Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1278,7 +1460,9 @@
   {
     "name": "Elizabeth Princess [A New Adventure]",
     "image": "assets/images/[A New Adventure] Princess Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1292,7 +1476,9 @@
   {
     "name": "Elizabeth Princess [New Legend]",
     "image": "assets/images/[New Legend] Princess Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1306,7 +1492,9 @@
   {
     "name": "Elizabeth Hostess [Boar Hat Tavern]",
     "image": "assets/images/[Boar Hat Tavern] Hostess Elizabeth.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1320,7 +1508,9 @@
   {
     "name": "Elizabeth Goddess [Holy Warrior]",
     "image": "assets/images/[Holy Warrior] Goddess Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1334,7 +1524,9 @@
   {
     "name": "Elizabeth Goddess [Spring Fantasy]",
     "image": "assets/images/[Spring Fantasy] Goddess Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1348,7 +1540,9 @@
   {
     "name": "Elizabeth of Reincarnation [Restored Memory]",
     "image": "assets/images/[Restored Memory] Elizabeth of Reincarnation.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1362,7 +1556,9 @@
   {
     "name": "Elizabeth Queen [Brilliant Protection]",
     "image": "assets/images/[Brilliant Protection] Queen Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1376,7 +1572,9 @@
   {
     "name": "Elizabeth Queen [Gift of the Snow]",
     "image": "assets/images/[Gift of the Snow] Queen Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1390,7 +1588,9 @@
   {
     "name": "Elizabeth & Hawk [Reverse]",
     "image": "assets/images/[Reverse] Hawk & Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1405,7 +1605,9 @@
   {
     "name": "Elizabeth & Hawk [Mascot]",
     "image": "assets/images/[Mascot] Hawk & Elizabeth.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1420,7 +1622,9 @@
   {
     "name": "Elizabeth & Hawk [Mobile Tavern]",
     "image": "assets/images/[Mobile Tavern] Hawk & Elizabeth.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1435,7 +1639,9 @@
   {
     "name": "Elizabeth & Hawk [Summer Mood]",
     "image": "assets/images/[Summer Mood] Guardian Hawk & Elizabeth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1450,7 +1656,9 @@
   {
     "name": "Ellatte Celestial [Wings of the Sky]",
     "image": "assets/images/[Wings of the Sky] Celestial Ellatte.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1464,7 +1672,9 @@
   {
     "name": "Ellatte Celestial [Guardian of Sky Castle]",
     "image": "assets/images/[Guardian of Sky Castle] Celestial Ellatte.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1478,7 +1688,9 @@
   {
     "name": "Ellatte Celestial [Pure Justice]",
     "image": "assets/images/[Pure Justice] Celestial Ellatte.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -1492,7 +1704,9 @@
   {
     "name": "Emilia Ruler Candidate [ReZero]",
     "image": "assets/images/[ReZero] Ruler Candidate Emilia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1506,7 +1720,9 @@
   {
     "name": "Eren Yeager [Cadet Corps]",
     "image": "assets/images/[Cadet Corps] Eren Yeager.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -1520,7 +1736,9 @@
   {
     "name": "Eren Yeager [Titan Form]",
     "image": "assets/images/[Titan Form] Eren Yeager.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1534,7 +1752,9 @@
   {
     "name": "Eren Yeager [Firm Belief]",
     "image": "assets/images/[Firm Belief] Eren Jaeger.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1548,7 +1768,9 @@
   {
     "name": "Eris Boreas [Mad Dog]",
     "image": "assets/images/[Mad Dog] Eris Boreas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1562,7 +1784,9 @@
   {
     "name": "Escanor The Indomitable [Eternal Sun]",
     "image": "assets/images/[Eternal Sun] Escanor The Indomitable.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "human"
     ],
@@ -1576,7 +1800,9 @@
   {
     "name": "Escanor Ultimate [Flame of Life]",
     "image": "assets/images/[Flame of Life] Ultimate Escanor.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1590,7 +1816,9 @@
   {
     "name": "Escanor The One [Invincible Avatar]",
     "image": "assets/images/[Invincible Avatar] Escanor The One.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1604,7 +1832,9 @@
   {
     "name": "Escanor Holy Knight [Sunshine]",
     "image": "assets/images/[Sunshine] Holy Knight Escanor.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1618,7 +1848,9 @@
   {
     "name": "Escanor Holy Knight [The Lion Sin of Pride]",
     "image": "assets/images/[The Lion Sin of Pride] Holy Knight Escanor.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1632,7 +1864,9 @@
   {
     "name": "Estarossa of Love [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Estarossa of Love.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1646,7 +1880,9 @@
   {
     "name": "Estarossa of Love [Elite Demon]",
     "image": "assets/images/[Elite Demon] Estarossa of Love.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1660,7 +1896,9 @@
   {
     "name": "Estarossa Berserk [Twisted Darkness]",
     "image": "assets/images/[Twisted Darkness] Berserk Estarossa.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1674,7 +1912,9 @@
   {
     "name": "Estarossa Berserk [Holy War Nightmare]",
     "image": "assets/images/[Holy War Nightmare] Berserk Estarossa.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1688,7 +1928,9 @@
   {
     "name": "Filo [Queen's Successor]",
     "image": "assets/images/[Queen's Successor] Filo.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1702,7 +1944,9 @@
   {
     "name": "Fitoria [Filolial Queen]",
     "image": "assets/images/[Filolial Queen] Fitoria.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1716,7 +1960,9 @@
   {
     "name": "Fraudrin of Selflessness [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Fraudrin of Selflessness.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1730,7 +1976,9 @@
   {
     "name": "Fraudrin of Selflessness [Elite Demon]",
     "image": "assets/images/[Elite Demon] Fraudrin of Selflessness.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1744,7 +1992,9 @@
   {
     "name": "Freesia Holy Knight [Weird Fangs]",
     "image": "assets/images/[Weird Fangs] Holy Knight Freesia.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -1758,7 +2008,9 @@
   {
     "name": "Freya Goddess of Beauty [Enchanted Queen]",
     "image": "assets/images/[Enchanted Queen] Goddess of Beauty Freya.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1772,7 +2024,9 @@
   {
     "name": "Freya Goddess of Beauty [Summer Illusion]",
     "image": "assets/images/[Summer Illusion] Goddess of Beauty Freyja.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1786,7 +2040,9 @@
   {
     "name": "Freyr Sun God [Master of Light]",
     "image": "assets/images/[Master of Light] Sun God Freyr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1800,7 +2056,9 @@
   {
     "name": "Freyr Sun God [Prince of the Vanir Gods]",
     "image": "assets/images/[Prince of the Vanir Gods] Sun God Freyr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1814,7 +2072,9 @@
   {
     "name": "Galland of Truth [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Galland of Truth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1828,7 +2088,9 @@
   {
     "name": "Galland of Truth [Elite Demon]",
     "image": "assets/images/[Elite Demon] Galland of Truth.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -1842,7 +2104,9 @@
   {
     "name": "Gamma Narberal [Pleiades]",
     "image": "assets/images/[Pleiades] Narberal Gamma.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1856,7 +2120,9 @@
   {
     "name": "Gelda Vampire [Undying Love]",
     "image": "assets/images/[Undying Love] Vampire Gelda.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1870,7 +2136,9 @@
   {
     "name": "Gelda Promise Keeper [Passionate Summer]",
     "image": "assets/images/[Passionate Summer] Promise Keeper Gelda.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1884,7 +2152,9 @@
   {
     "name": "Gerharde Aide [Three Millennia of Memories]",
     "image": "assets/images/[Three Millennia of Memories] Aide Gerharde.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1898,7 +2168,9 @@
   {
     "name": "Ghislaine Dedoldia [Sword King]",
     "image": "assets/images/[Sword King] Ghislaine Dedoldia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1912,7 +2184,9 @@
   {
     "name": "Gilthunder Guardian [Thunderbolt]",
     "image": "assets/images/[Thunderbolt] Guardian Gilthunder.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -1926,7 +2200,9 @@
   {
     "name": "Gilthunder Holy Knight [Chivalrous]",
     "image": "assets/images/[Chivalrous] Holy Knight Gilthunder.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -1940,7 +2216,9 @@
   {
     "name": "Gilthunder Holy Knight [Thunderbolt]",
     "image": "assets/images/[Star of the Kingdom] Holy Knight Gilthunder.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -1954,7 +2232,9 @@
   {
     "name": "Glass [Vassal Wielder]",
     "image": "assets/images/[Vassal Wielder] Glass.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -1968,7 +2248,9 @@
   {
     "name": "Gloxinia of Repose [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Gloxinia of Repose.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1982,7 +2264,9 @@
   {
     "name": "Gloxinia of Repose [Elite Demon]",
     "image": "assets/images/[Elite Demon] Gloxinia of Repose.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -1996,7 +2280,9 @@
   {
     "name": "Golgius [Weird Fangs]",
     "image": "assets/images/[Weird Fangs] Golgius.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -2010,7 +2296,9 @@
   {
     "name": "Gowther Holy Knigh [Liones's Hero]",
     "image": "assets/images/[Liones's Hero] Holy Knight Gowther.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2024,7 +2312,9 @@
   {
     "name": "Gowther Young Villager [Wanted Man]",
     "image": "assets/images/[Wanted Man] Young Villager Gowther.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2038,7 +2328,9 @@
   {
     "name": "Gowther Holy Knight [The Goat Sin of Lust]",
     "image": "assets/images/[The Goat Sin of Lust] Holy Knight Gowther.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2052,7 +2344,9 @@
   {
     "name": "Gowther Holy Knight [Halloween]",
     "image": "assets/images/[Halloween] Holy Knight Gowther.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2066,7 +2360,9 @@
   {
     "name": "Gowther Hijack [Complications]",
     "image": "assets/images/[Complications] Hijack Gowther.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2080,7 +2376,9 @@
   {
     "name": "Gowther [Wandering Knight]",
     "image": "assets/images/[Wandering Knight] Gowther.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown"
     ],
@@ -2094,7 +2392,9 @@
   {
     "name": "Griamore Guardian [Iron-wall Knight]",
     "image": "assets/images/[Iron-wall Knight] Guardian Griamore.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2108,7 +2408,9 @@
   {
     "name": "Griamore Ranger [Adventurer]",
     "image": "assets/images/[Adventurer] Ranger Griamore.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2122,7 +2424,9 @@
   {
     "name": "Griamore Ranger [Champion]",
     "image": "assets/images/[Champion] Ranger Griamore.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2136,7 +2440,9 @@
   {
     "name": "Griamore Guardian [Knight of the Holy War]",
     "image": "assets/images/[Knight of the Holy War] Guardian Griamore.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2150,7 +2456,9 @@
   {
     "name": "Guila Guardian [Explosion]",
     "image": "assets/images/[Explosion] Guardian Guila.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2164,7 +2472,9 @@
   {
     "name": "Guila Guardian [Hallowen]",
     "image": "assets/images/[Halloween] Guardian Guila.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2178,7 +2488,9 @@
   {
     "name": "Guila Holy knight [Rapier]",
     "image": "assets/images/[Rapier] Holy Knight Guila.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2192,7 +2504,9 @@
   {
     "name": "Gustav Holy Knight [Knight of Ice]",
     "image": "assets/images/[Knight of Ice] Holy Knight Gustav.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2206,7 +2520,9 @@
   {
     "name": "Hawk Captain [Knighthood of Scraps Disposal]",
     "image": "assets/images/[Knighthood of Scraps Disposal] Captain Hawk.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2220,7 +2536,9 @@
   {
     "name": "Hawk Captain [New Pub]",
     "image": "assets/images/[New Pub] Captain Hawk.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2234,7 +2552,9 @@
   {
     "name": "Hawk & Oslo [Knighthood of Scraps Disposal]",
     "image": "assets/images/[Knighthood of Scraps Disposal] Oslo & Hawk.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2249,7 +2569,9 @@
   {
     "name": "Hawk & Oslo [Fun Party]",
     "image": "assets/images/[Fun Party] Oslo & Hawk.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2264,7 +2586,9 @@
   {
     "name": "Hawk & Oslo [Maritime Troublemakers]",
     "image": "assets/images/[Maritime Troublemakers] Oslo & Hawk.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2279,7 +2603,9 @@
   {
     "name": "Hel Queen [Shepherd of Souls]",
     "image": "assets/images/[Shepherd of Souls] Queen Hel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2293,7 +2619,9 @@
   {
     "name": "Hel Repose of Soul [Principled Perfect]",
     "image": "assets/images/[Principled Perfect] Repose of Soul Hel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2307,7 +2635,9 @@
   {
     "name": "Helbram Fairy [Forest Guardian]",
     "image": "assets/images/[Forest Guardian] Fairy Helbram.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2321,7 +2651,9 @@
   {
     "name": "Helbram [Reincarnation of Revenge]",
     "image": "assets/images/[Reincarnation of Revenge] Helbram.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2335,7 +2667,9 @@
   {
     "name": "Helbram Fairy [Royalty]",
     "image": "assets/images/[Royalty] Fairy Helbram.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2349,7 +2683,9 @@
   {
     "name": "Hendrickson Grandmaster [Melt]",
     "image": "assets/images/[Melt] Grandmaster Hendrickson.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2363,7 +2699,9 @@
   {
     "name": "Hendrickson Druid [Omen of Chaos]",
     "image": "assets/images/[Omen of Chaos] Druid Hendrickson.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2377,7 +2715,9 @@
   {
     "name": "Hendrickson Demon [Ashen Desire]",
     "image": "assets/images/[Ashen Desire] Demon Hendrickson.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -2391,7 +2731,9 @@
   {
     "name": "Howzer Holy Knight [Tempest]",
     "image": "assets/images/[Tempest] Holy Knight Howzer.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2405,7 +2747,9 @@
   {
     "name": "Howzer Ranger [Star of the Kingdom]",
     "image": "assets/images/[Star of the Kingdom] Ranger Howzer.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2419,7 +2763,9 @@
   {
     "name": "Howzer Ranger [Liones Royalty]",
     "image": "assets/images/[Liones Royalty] Ranger Howzer.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2433,7 +2779,9 @@
   {
     "name": "Howzer Holy Knight [Holy War Knight]",
     "image": "assets/images/[Holy War Knight] Holy Knight Howzer.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2447,7 +2795,9 @@
   {
     "name": "Hugo Holy Knight [Roars of Dawn]",
     "image": "assets/images/[Roars of Dawn] Holy Knight Hugo.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -2461,7 +2811,9 @@
   {
     "name": "Jenna Druid [Guardian of Istal]",
     "image": "assets/images/[Guardian of Istal] Druid Jenna.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2475,7 +2827,9 @@
   {
     "name": "Jenna Druid [Sweet Temptation]",
     "image": "assets/images/[Sweet Temptation] Druid Jenna.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2489,7 +2843,9 @@
   {
     "name": "Jenna Lead Vocalist [MAVE]",
     "image": "assets/images/[MAVE] Lead Vocalist Jenna.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2503,7 +2859,9 @@
   {
     "name": "Guardian Jericho [Knight of Frost]",
     "image": "assets/images/[Knight of Frost] Guardian_Jericho.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2517,7 +2875,9 @@
   {
     "name": "Jericho Guardian [Godspeed Knight]",
     "image": "assets/images/[Godspeed Knight] Guardian Jericho.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2531,7 +2891,9 @@
   {
     "name": "Jericho Guardian [New Legend]",
     "image": "assets/images/[New Legend] Guardian Jericho.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2545,7 +2907,9 @@
   {
     "name": "Jericho Holy Knight [Adventurer]",
     "image": "assets/images/[Adventurer] Holy Knight Jericho.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2559,7 +2923,9 @@
   {
     "name": "Jericho Holy Knight [New Generation]",
     "image": "assets/images/[New Generation] Holy Knight Jericho.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2573,7 +2939,9 @@
   {
     "name": "Jillian Holy Knight [Roars of Dawn]",
     "image": "assets/images/[Roars of Dawn] Holy Knight Jillian.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -2587,7 +2955,9 @@
   {
     "name": "Jim Hoppers [Stranger Things]",
     "image": "assets/images/[Stranger Things] Jim Hoppers.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2601,7 +2971,9 @@
   {
     "name": "Jormungandr The World Serpent [Snake Calmer]",
     "image": "assets/images/[Snake Calmer] The World Serpent Jormungandr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2615,7 +2987,9 @@
   {
     "name": "Jormungandr World Serpent [Sweet Temptation]",
     "image": "assets/images/[Sweet Temptation] World Serpent Jormungandr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -2629,7 +3003,9 @@
   {
     "name": "Jude Holy Knight [Weird Fangs]",
     "image": "assets/images/[Weird Fangs] Holy Knight Jude.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -2643,7 +3019,9 @@
   {
     "name": "King Fart [Disaster Old]",
     "image": "assets/images/[Disaster Old] Fart King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2657,7 +3035,9 @@
   {
     "name": "King & Diane [Rulers of the New Era]",
     "image": "assets/images/[Rulers of the New Era] King & Diane.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "fairy",
       "giant"
@@ -2673,7 +3053,9 @@
   {
     "name": "King the Fairy King [The Grizzly Sin of Sloth]",
     "image": "assets/images/[The Grizzly Sin of Sloth] King the Fairy King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2687,7 +3069,9 @@
   {
     "name": "King the Fairy King [Forest Guardian]",
     "image": "assets/images/[Forest Guardian] King the Fairy King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2701,7 +3085,9 @@
   {
     "name": "King the Fairy King [Harlequin]",
     "image": "assets/images/[Harlequin] King the Fairy King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2715,7 +3101,9 @@
   {
     "name": "King Old Fart [Protector of Dolls]",
     "image": "assets/images/[Protector of Dolls] Old Fart King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2729,7 +3117,9 @@
   {
     "name": "King Old Fart [The Seven Deadly Sins]",
     "image": "assets/images/[The Seven Deadly Sins] Old Fart King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2743,7 +3133,9 @@
   {
     "name": "King Small Winged [Sweet Jelly]",
     "image": "assets/images/[Sweet Jelly] Small Winged King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2757,7 +3149,9 @@
   {
     "name": "King New Wings [Signs of Maturity]",
     "image": "assets/images/[Signs of Maturity] New Wings King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2771,7 +3165,9 @@
   {
     "name": "Harlequin Fairy King [Protector King]",
     "image": "assets/images/[Protector King] Harlequin Fairy King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2785,7 +3181,9 @@
   {
     "name": "Fairy King Harlequin [Symbol of Unity]",
     "image": "assets/images/[Symbol of Unity] Fairy King Harlequin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2799,7 +3197,9 @@
   {
     "name": "King Tree Guardian [Friendly Classmate]",
     "image": "assets/images/[Friendly Classmate] Tree Guardian King.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -2813,7 +3213,9 @@
   {
     "name": "Kazayama Kizuna [Hunting Hero]",
     "image": "assets/images/[Hunting Hero] Kazayama Kizuna.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2827,7 +3229,9 @@
   {
     "name": "Kyo Kusanagi [KOF '98]",
     "image": "assets/images/[KOF '98] Kusanagi Kyo.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2841,7 +3245,9 @@
   {
     "name": "Iori Yagami [KOF '98]",
     "image": "assets/images/[KOF '98] Iori Yagami.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2855,7 +3261,9 @@
   {
     "name": "Jue Viole Grace [Slayer Candidate]",
     "image": "assets/images/[Slayer Candidate] Jue Viole Grace.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2869,7 +3277,9 @@
   {
     "name": "Lancelot Young Knight [Hero's Bloodline]",
     "image": "assets/images/[Hero's Bloodline] Young Knight Lancelot.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "human",
       "fairy"
@@ -2884,7 +3294,9 @@
   {
     "name": "Levi [Greatest Soldier]",
     "image": "assets/images/[Greatest Soldier] Levi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2898,7 +3310,9 @@
   {
     "name": "Levi [Indomitable Feather]",
     "image": "assets/images/[Indomitable Feather] Levi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2912,7 +3326,9 @@
   {
     "name": "Lillia Mage [Doombringer]",
     "image": "assets/images/[Doombringer] Mage Lillia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2926,7 +3342,9 @@
   {
     "name": "Lillia Mage [Mastermind]",
     "image": "assets/images/[Mastermind] Mage Lillia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2940,7 +3358,9 @@
   {
     "name": "Lillia of Desire [Advent of Destruction]",
     "image": "assets/images/[Advent of Destruction] Lillia of Desire.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2954,7 +3374,9 @@
   {
     "name": "Lillia of Desire [Illusion of Holy Nigth]",
     "image": "assets/images/[Illusion of Holy Night] Lillia of Desire.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -2968,7 +3390,9 @@
   {
     "name": "Liz Knight of Danafor [Memory Fragment]",
     "image": "assets/images/[Memory Fragment] Knight of Danafor Liz.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -2983,7 +3407,9 @@
   {
     "name": "Liz Knight of Danafor [Starry Night's Illusion]",
     "image": "assets/images/[Starry Night's Illusion] Knight of Danafor Liz.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -2998,7 +3424,9 @@
   {
     "name": "Liz Knight of Danafor [Gift of Happiness]",
     "image": "assets/images/[Gift of Happiness] Knight of Danafor Liz.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3013,7 +3441,9 @@
   {
     "name": "Loki God of Mischief [Banished Chaos]",
     "image": "assets/images/[Banished Chaos] God of Mischief Loki.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -3027,7 +3457,9 @@
   {
     "name": "Ludociel of Flash [The Four Archangels]",
     "image": "assets/images/[The Four Archangels] Ludociel of Flash.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3041,7 +3473,9 @@
   {
     "name": "Ludociel of Flash [Divine Proxy]",
     "image": "assets/images/[Divine Proxy] Ludociel of Flash.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3055,7 +3489,9 @@
   {
     "name": "Ludociel Oath of Light [Advent of Flash]",
     "image": "assets/images/[Advent of Flash] Oath of Light Ludociel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3069,7 +3505,9 @@
   {
     "name": "Covenant of Light Ludociel [Summer Mirage]",
     "image": "assets/images/[Summer Mirage] Covenant of Light Ludociel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3083,7 +3521,9 @@
   {
     "name": "Mael of Sun [The Four Archangels]",
     "image": "assets/images/[The Four Archangels] Mael of Sun.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3098,7 +3538,9 @@
   {
     "name": "Mael Angel of Despair [Blackened Wings]",
     "image": "assets/images/[Blackened Wings] Angel of Despair Mael.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -3113,7 +3555,9 @@
   {
     "name": "Mai Shiranui [KOF '98]",
     "image": "assets/images/[KOF '98] Shiranui Mai.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3127,7 +3571,9 @@
   {
     "name": "Marmas Holy Knight [Boom Boom Pow]",
     "image": "assets/images/[Boom Boom Pow] Holy Knight Marmas.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -3141,7 +3587,9 @@
   {
     "name": "Matrona Mercenary [Fang of the Land]",
     "image": "assets/images/[Fang of the Land] Mercenary Matrona.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -3155,7 +3603,9 @@
   {
     "name": "Matrona Mercenary [Halloween]",
     "image": "assets/images/[Halloween] Mercenary Matrona.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -3169,7 +3619,9 @@
   {
     "name": "Matrona [A Vibrant Proud]",
     "image": "assets/images/[A vibrant proud] Matrona.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -3183,7 +3635,9 @@
   {
     "name": "Megelda Valkyrie [Guide of Valhalla]",
     "image": "assets/images/[Guide of Valhalla] Megerda Valkyrie.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3197,7 +3651,9 @@
   {
     "name": "Megellda Valkyrie [Pride of Valhalla]",
     "image": "assets/images/[Pride of Valhalla] Valkyrie Megellda.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3211,7 +3667,9 @@
   {
     "name": "Megumin Crimson Demon Girl [Arch Wizard]",
     "image": "assets/images/[Arch Wizard] Crimson Demon Girl Megumin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3225,7 +3683,9 @@
   {
     "name": "Melascula of Faith [Elite Demon]",
     "image": "assets/images/[Elite Demon] Melascula of Faith.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3239,7 +3699,9 @@
   {
     "name": "Melascula of Faith [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Melascula of Faith.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3253,7 +3715,9 @@
   {
     "name": "Melascula of Faith [Bitter & Sweet]",
     "image": "assets/images/[Bitter & Sweet] Melascula of Faith.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3267,7 +3731,9 @@
   {
     "name": "Meliodas Berserk [Cruel Nightmare]",
     "image": "assets/images/[Cruel Nightmare] Berserk Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3281,7 +3747,9 @@
   {
     "name": "Meliodas Berserk [Assault Mode]",
     "image": "assets/images/[Assault Mode] Berserk Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3295,7 +3763,9 @@
   {
     "name": "Meliodas Captain [The Seven Deadly Sins]",
     "image": "assets/images/[The Seven Deadly Sins] Captain Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3309,7 +3779,9 @@
   {
     "name": "Meliodas Master [Boar Hat Tavern]",
     "image": "assets/images/[Boar Hat Tavern] Master Meliodas.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "demon"
     ],
@@ -3323,7 +3795,9 @@
   {
     "name": "Meliodas Captain [Halloween]",
     "image": "assets/images/[Halloween] Captain Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3337,7 +3811,9 @@
   {
     "name": "Meliodas Demon [The Dragon Sin of Wrath]",
     "image": "assets/images/[The Dragon Sin of Wrath] Demon Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3351,7 +3827,9 @@
   {
     "name": "Meliodas Demon [Knight of Wrath]",
     "image": "assets/images/[Knight of Wrath] Demon Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3365,7 +3843,9 @@
   {
     "name": "Meliodas Demon [New Legend]",
     "image": "assets/images/[New Legend] Demon Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3379,7 +3859,9 @@
   {
     "name": "Meliodas Lostvayne [Ragnarok]",
     "image": "assets/images/[Ragnarok] Meliodas Lostvayne.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3393,7 +3875,9 @@
   {
     "name": "Meliodas Lostvayne [Virtual Body Doubles]",
     "image": "assets/images/[Virtual Body Doubles] Lostvayne Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3407,7 +3891,9 @@
   {
     "name": "Meliodas Traitor [Holy Warrior]",
     "image": "assets/images/[Holy Warrior] Traitor Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3421,7 +3907,9 @@
   {
     "name": "Meliodas Purgatory [Cursed Shackles]",
     "image": "assets/images/[Cursed Shackles] Purgatory Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3435,7 +3923,9 @@
   {
     "name": "Meliodas Captain [Tomorrow's Champion]",
     "image": "assets/images/[Tomorrow's Champion] Captain Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3449,7 +3939,9 @@
   {
     "name": "Meliodas Demon King [End of an Era]",
     "image": "assets/images/[End of an Era] Demon King Meliodas.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "demon"
     ],
@@ -3463,7 +3955,9 @@
   {
     "name": "Merlin Great Mage [The Boar Sin of Gluttony]",
     "image": "assets/images/[The Boar Sin of Gluttony] Great Mage Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3477,7 +3971,9 @@
   {
     "name": "Merlin Daughter of Belialuin [Blessings of Gods]",
     "image": "assets/images/[Blessings of Gods] Daughter of Belialuin Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3491,7 +3987,9 @@
   {
     "name": "Merlin Great Mage [Infinity]",
     "image": "assets/images/[Infinity] Great Mage Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3505,7 +4003,9 @@
   {
     "name": "Merlin Great Mage [Collector]",
     "image": "assets/images/[Collector] Great Mage Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3519,7 +4019,9 @@
   {
     "name": "Merlin Truthseeker [Seaside Lady]",
     "image": "assets/images/[Seaside Lady] Truthseeker Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3533,7 +4035,9 @@
   {
     "name": "Merlin Truthseeker [Ragnarok]",
     "image": "assets/images/[Ragnarok] Merlin Truth Seeker.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3547,7 +4051,9 @@
   {
     "name": "Merlin Infinity Mage [The Last Sage]",
     "image": "assets/images/[The Last Sage] Infinity Mage Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3561,7 +4067,9 @@
   {
     "name": "Merlin Truth Seeker [Witch of the Snow]",
     "image": "assets/images/[Witch of the Snow] Truth Seeker Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3575,7 +4083,9 @@
   {
     "name": "Merlin Mage of Infinity [Ocean Seeker]",
     "image": "assets/images/[Ocean Seeker] Mage of Infinity Merlin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3589,7 +4099,9 @@
   {
     "name": "Merlin & Escanor [Dusk's Oath]",
     "image": "assets/images/[Dusk's Oath] Merlin & Escanor.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown",
       "human"
@@ -3605,7 +4117,9 @@
   {
     "name": "Mikasa Ackermann [Greatest Soldier]",
     "image": "assets/images/[Greatest Soldier] Mikasa Ackermann.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3619,7 +4133,9 @@
   {
     "name": "Mike Wheelers [Stranger Things]",
     "image": "assets/images/[Stranger Things] Mike Wheelers.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3633,7 +4149,9 @@
   {
     "name": "Milim Nava [Tyrant of Destruction]",
     "image": "assets/images/[Tyrant of Destruction] Milim Nava.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3647,7 +4165,9 @@
   {
     "name": "Milim Nava [Proven Power]",
     "image": "assets/images/[Proven Power] Milim Nava.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3661,7 +4181,9 @@
   {
     "name": "Mono Human Weapon [Shepherd of Death]",
     "image": "assets/images/[Shepherd of Death] Human Weapon Mono.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3675,7 +4197,9 @@
   {
     "name": "Mono Human Weapon [Advent of Destruction]",
     "image": "assets/images/[Advent of Destruction] Human Weapon Mono.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3689,7 +4213,9 @@
   {
     "name": "Mono Iron Blood [Weapon Master]",
     "image": "assets/images/[Weapon Master] Iron Blood Mono.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3703,7 +4229,9 @@
   {
     "name": "Mono Iron Blood [Full Moon Shadow]",
     "image": "assets/images/[Full Moon Shadow] Iron Blood Mono.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3717,7 +4245,9 @@
   {
     "name": "Mono of Blood and Iron [Blade Unleashed]",
     "image": "assets/images/[Blade Unleashed] Mono of Blood and Iron.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3731,7 +4261,9 @@
   {
     "name": "Monspeet of Reticence [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Monspeet of Reticence.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3745,7 +4277,9 @@
   {
     "name": "Monspeet of Reticence [Elite Demon]",
     "image": "assets/images/[Elite Demon] Monspeet of Reticence.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -3759,7 +4293,9 @@
   {
     "name": "Nanashi Foreign Swordsman [Swift Sword]",
     "image": "assets/images/[Swift Sword] Foreign Swordsman Nanashi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3773,7 +4309,9 @@
   {
     "name": "Naofumi Iwatani [Shield Hero]",
     "image": "assets/images/[Shield Hero] Iwatani Naofumi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3787,7 +4325,9 @@
   {
     "name": "Nasiens Herbalist [Venom Mixing]",
     "image": "assets/images/[Venom Mixing] Herbalist Nasiens.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3801,7 +4341,9 @@
   {
     "name": "Pellegarde Knight Black [Burning Spirit]",
     "image": "assets/images/[Burning Spirit] Black Knight Pellegarde.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3815,7 +4357,9 @@
   {
     "name": "Percival Boy of Hope [A New Adventure]",
     "image": "assets/images/[A New Adventure] Boy of Hope Percival.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3829,7 +4373,9 @@
   {
     "name": "Percival Little Hero [Unknown Power]",
     "image": "assets/images/[Unknown Power] Little Hero Percival.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3843,7 +4389,9 @@
   {
     "name": "Raphtalia [Naofumi's Sword]",
     "image": "assets/images/[Naofumi's Sword] Raphtalia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3857,7 +4405,9 @@
   {
     "name": "Ram Twin Maid Sister [ReZero]",
     "image": "assets/images/[ReZero] Twin Maid Sister Ram.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3871,7 +4421,9 @@
   {
     "name": "Reinhard Sword Saint [ReZero]",
     "image": "assets/images/[ReZero] Sword Saint Reinhard.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3885,7 +4437,9 @@
   {
     "name": "Rem Twin Maid Sister [ReZero]",
     "image": "assets/images/[ReZero] Twin Maid Sister Rem.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3899,7 +4453,9 @@
   {
     "name": "Rimuru Tempest [Octagram]",
     "image": "assets/images/[Octagram] Rimuru Tempest.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3913,7 +4469,9 @@
   {
     "name": "Rimuru [Ruler of Monsters]",
     "image": "assets/images/[Ruler of Monsters] Rimuru.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3927,7 +4485,9 @@
   {
     "name": "Rimuru [Slime]",
     "image": "assets/images/[Slime] Rimuru.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "unknown"
     ],
@@ -3941,7 +4501,9 @@
   {
     "name": "Roxy Queen of Explosions [Halloween]",
     "image": "assets/images/[Halloween] Queen of Explosions Roxy.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3955,7 +4517,9 @@
   {
     "name": "Roxy Queen of Explosions [Mad Destroyer]",
     "image": "assets/images/[Mad Destroyer] Queen of Explosions Roxy.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3969,7 +4533,9 @@
   {
     "name": "Roxy Queen of Explosions [Midsummer Sun]",
     "image": "assets/images/[Midsummer Sun] Queen of Explosions Roxy.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3983,7 +4549,9 @@
   {
     "name": "Roxy of Madness [Vengeful Saw Blade]",
     "image": "assets/images/[Vengeful Saw Blade] Roxy of Madness.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -3997,7 +4565,9 @@
   {
     "name": "Roxy of Madness [Winter Whirlwind]",
     "image": "assets/images/[Winter Whirlwind] Roxy of Madness.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4011,7 +4581,9 @@
   {
     "name": "Roxy Migurdia [King-Class Water Mage]",
     "image": "assets/images/[King-Class Water Mage] Roxy Migurdia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4025,7 +4597,9 @@
   {
     "name": "Rudeus Greyrat [Otherworldly Reincarnation]",
     "image": "assets/images/[Otherworldly Reincarnation] Rudeus Greyrat.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4039,7 +4613,9 @@
   {
     "name": "Rugal Omega [KOF '98]",
     "image": "assets/images/[KOF '98] Omega Rugal.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4053,7 +4629,9 @@
   {
     "name": "Ruin Holy Knight [Weird Fangs]",
     "image": "assets/images/[Weird Fangs] Holy Knight Ruin.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -4067,7 +4645,9 @@
   {
     "name": "Sabunak Nightmare [Abyssal Shadow]",
     "image": "assets/images/[Abyssal Shadow] Nightmare Sabunak.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown"
     ],
@@ -4081,7 +4661,9 @@
   {
     "name": "Salos Nightmare [Chains of Despair]",
     "image": "assets/images/[Chains of Despair] Nightmare Salos.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown"
     ],
@@ -4095,7 +4677,9 @@
   {
     "name": "Sariel of Tornado [The Four Archangels]",
     "image": "assets/images/[The Four Archangels] Sariel of Tornado.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -4109,7 +4693,9 @@
   {
     "name": "Sariel Covenant of Light [Advent of Tornado]",
     "image": "assets/images/[Advent of Tornado] Covenant of Light Sariel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -4123,7 +4709,9 @@
   {
     "name": "Sariel Covenant of Light [Winds of Hope]",
     "image": "assets/images/[Winds of Hope] Covenant of Light Sariel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -4137,7 +4725,9 @@
   {
     "name": "Shadow Leader [The Eminence in Shadow]",
     "image": "assets/images/[The Eminence in Shadow] Leader Shadow.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4151,7 +4741,9 @@
   {
     "name": "Shalltear Bloodfallen [Bloodie Valkyrie]",
     "image": "assets/images/[Bloodie Valkyrie] Shalltear Bloodfallen.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4165,7 +4757,9 @@
   {
     "name": "Shin Gamer [Halloween]",
     "image": "assets/images/[Halloween] Gamer Shin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4179,7 +4773,9 @@
   {
     "name": "Shin Gamer [Dungeon Raider]",
     "image": "assets/images/[Dungeon Raider] Gamer Shin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4193,7 +4789,9 @@
   {
     "name": "Shin [The Star of the Guild's Expectations]",
     "image": "assets/images/[The Star of the Guild's Expectations] Shin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4207,7 +4805,9 @@
   {
     "name": "Shinra Kusakabe [Hero of Flames]",
     "image": "assets/images/[Hero of Flames] Shinra Kusakabe.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4221,7 +4821,9 @@
   {
     "name": "Shion [Demon Lord's Secretary]",
     "image": "assets/images/[Demon Lord's Secretary] Shion.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4235,7 +4837,9 @@
   {
     "name": "Sho Kusakabe [Frozen Time]",
     "image": "assets/images/[Frozen Time] Sho Kusakabe.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4249,7 +4853,9 @@
   {
     "name": "Shuna [Oni]",
     "image": "assets/images/[Oni] Shuna.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4263,7 +4869,9 @@
   {
     "name": "Sigurd Prince Crowned [Owner of Gram]",
     "image": "assets/images/[Owner of Gram] Sigurd Prince Crowned.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4277,7 +4885,9 @@
   {
     "name": "Sigurd Prince [Curse of Greed]",
     "image": "assets/images/[Curse of Greed] Prince Sigurd.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4291,7 +4901,9 @@
   {
     "name": "Simon Holy Knight [Roars of Dawn]",
     "image": "assets/images/[Roars of Dawn] Holy Knight Simon.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -4305,7 +4917,9 @@
   {
     "name": "Skadi Titan [Hunter of Severe Cold]",
     "image": "assets/images/[Hunter of Severe Cold] Titan Skadi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -4319,7 +4933,9 @@
   {
     "name": "Skadi [The Hunter]",
     "image": "assets/images/[The Hunter] Skadi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -4333,7 +4949,9 @@
   {
     "name": "Skadi Giant [Frostbane Warrior]",
     "image": "assets/images/[Frostbane Warrior] Giant Skadi.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -4347,7 +4965,9 @@
   {
     "name": "Skuld Goddess of Fate [Destiny Defier]",
     "image": "assets/images/[Destiny Defier] Goddess of Fate Skuld.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "giant"
     ],
@@ -4361,7 +4981,9 @@
   {
     "name": "Slater Hunter [Overpower]",
     "image": "assets/images/[Overpower] Hunter Slater.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4375,7 +4997,9 @@
   {
     "name": "Slater Captain [Roars of Dawn]",
     "image": "assets/images/[Roars of Dawn] Captain Slater.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -4389,7 +5013,9 @@
   {
     "name": "Slater Hunter [Halloween]",
     "image": "assets/images/[Halloween] Hunter Slater.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4403,7 +5029,9 @@
   {
     "name": "Sung Jinwoo Monarch of Shadows [S-Rank Hunter]",
     "image": "assets/images/[S-Rank Hunter] Monarch of Shadows Sung Jinwoo.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4417,7 +5045,9 @@
   {
     "name": "Taizoo Champion [Vaizel Fight Festival]",
     "image": "assets/images/[Vaizel Fight Festival] Champion Taizoo.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -4431,7 +5061,9 @@
   {
     "name": "Tamaki Kotatsu [Red Flame Nekomata]",
     "image": "assets/images/[Red Flame Nekomata] Tamaki Kotatsu.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4445,7 +5077,9 @@
   {
     "name": "Tarmiel of Ocean [The Four Archangels]",
     "image": "assets/images/[The Four Archangels] Tarmiel of Ocean.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -4459,7 +5093,9 @@
   {
     "name": "Tarmiel Covenant of Light [Advent of Ocean]",
     "image": "assets/images/[Advent of Ocean] Covenant of Light Tarmiel.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "goddess"
     ],
@@ -4473,7 +5109,9 @@
   {
     "name": "Terry Bogard [KOF '98]",
     "image": "assets/images/[KOF '98] Bogard Terry.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4487,7 +5125,9 @@
   {
     "name": "Thonar Wanderer [Warrior of Justice]",
     "image": "assets/images/[Warrior of Justice] Thonar Wanderer.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4501,7 +5141,9 @@
   {
     "name": "Thonar Wanderer [Hidden Savior]",
     "image": "assets/images/[Hidden Savior] Thonar Wanderer.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4515,7 +5157,9 @@
   {
     "name": "Thor the God of Thunder [Hammer of Justice]",
     "image": "assets/images/[Hammer of Justice] Thor the God of Thunder.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown"
     ],
@@ -4529,7 +5173,9 @@
   {
     "name": "Tristan Prince [Future of Liones]",
     "image": "assets/images/[Future of Liones] Prince Tristan.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4543,7 +5189,9 @@
   {
     "name": "Tristan Prince [Holy Knight Aspirant]",
     "image": "assets/images/[Holy Knight Aspirant] Prince Tristan.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4557,7 +5205,9 @@
   {
     "name": "Tristan Knight of the Prophecy [Light of Liones]",
     "image": "assets/images/[Light of Liones] Knight of the Prophecy Tristan.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "goddess",
       "demon"
@@ -4573,7 +5223,9 @@
   {
     "name": "Twigo Apprentice Holy Knight [Confirmation]",
     "image": "assets/images/[Confirmation] Apprentice Holy Knight Twigo.png",
-    "grade": "r",
+    "grades": [
+      "r"
+    ],
     "races": [
       "human"
     ],
@@ -4587,7 +5239,9 @@
   {
     "name": "Tyr God of War [Indomitable Will]",
     "image": "assets/images/[Indomitable Will] God of War Tyr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4601,7 +5255,9 @@
   {
     "name": "Tyr God of War [Flery Youth]",
     "image": "assets/images/[Flery Youth] God of War Tyr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -4615,7 +5271,9 @@
   {
     "name": "Urek Mazino [Free Spirit]",
     "image": "assets/images/[Free Spirit] Urek Mazino.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4629,7 +5287,9 @@
   {
     "name": "Valenti Weapon Researcher [Earthshaker]",
     "image": "assets/images/[Earthshaker] Weapon Researcher Valenti.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4643,7 +5303,9 @@
   {
     "name": "Valenti Weapon Researcher [Mad Inventor]",
     "image": "assets/images/[Mad Inventor] Weapon Researcher Valenti.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4657,7 +5319,9 @@
   {
     "name": "Valenti of Obsession [Magic Weapon MK-II]",
     "image": "assets/images/[Magic Weapon MK-II] Valenti of Obsession.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4671,7 +5335,9 @@
   {
     "name": "Valenti Weapon Researcher [Sunny Vacation]",
     "image": "assets/images/[Sunny Vacation] Weapon Researcher Valenti.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4685,7 +5351,9 @@
   {
     "name": "Valenti of Obsession [White Snow Present]",
     "image": "assets/images/[White Snow Present] Valenti of Obsession.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4699,7 +5367,9 @@
   {
     "name": "Valenti [Steel Engineer]",
     "image": "assets/images/[Steel Engineer] Valenti.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4713,7 +5383,9 @@
   {
     "name": "Varghese Knight Retired [Veteran Warrior]",
     "image": "assets/images/[Veteran Warrior] Retired Knight Varghese.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4727,7 +5399,9 @@
   {
     "name": "Vivian Mage [Reincarnation of Obession]",
     "image": "assets/images/[Reincarnation of Obession] Mage Vivian.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -4741,7 +5415,9 @@
   {
     "name": "Will Byers [Stranger Things]",
     "image": "assets/images/[Stranger Things] Will Byers.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4755,7 +5431,9 @@
   {
     "name": "Weinheidt Holy Knight [Roars of Dawn]",
     "image": "assets/images/[Roars of Dawn] Holy Knight Weinheidt.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "human"
     ],
@@ -4769,7 +5447,9 @@
   {
     "name": "Yihwa Yeon [Red Flame Princess]",
     "image": "assets/images/[Red Flame Princess] Yihwa Yeon.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4783,7 +5463,9 @@
   {
     "name": "Yuri Ha Zahard [Princess of Zahard]",
     "image": "assets/images/[Princess of Zahard] Ha Yuri Zahard.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4797,7 +5479,9 @@
   {
     "name": "Zahard Data [Secret Floor]",
     "image": "assets/images/[Secret Floor] Data Zahard.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4811,7 +5495,9 @@
   {
     "name": "Zaneri Druid [Sweet Temptation]",
     "image": "assets/images/[Sweet Temptation] Druid Zaneri.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4825,7 +5511,9 @@
   {
     "name": "Zaneri Druid [Holiday Diviner]",
     "image": "assets/images/[Holiday Diviner] Druid Zaneri.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4839,7 +5527,9 @@
   {
     "name": "Zaratras Grandmaster [Reincarnation of Conviction]",
     "image": "assets/images/[Reincarnation of Conviction] Grandmaster Zaratras.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4853,7 +5543,9 @@
   {
     "name": "Zeldris of Piety [Elite Demon]",
     "image": "assets/images/[Elite Demon] Zeldris of Piety.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -4867,7 +5559,9 @@
   {
     "name": "Zeldris of Piety [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Zeldris of Piety.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -4881,7 +5575,9 @@
   {
     "name": "Zeldris Executioner [Demon Kings Deputy]",
     "image": "assets/images/[Demon Kings Deputy] Executioner Zeldris.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -4895,7 +5591,9 @@
   {
     "name": "Zeldris Prince of Darkness [Ominus Nebula]",
     "image": "assets/images/[Ominus Nebula] Prince of Darkness Zeldris.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -4909,7 +5607,9 @@
   {
     "name": "Another Ban [A Twisted World]",
     "image": "assets/images/[A Twisted World] Another Ban.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4923,7 +5623,9 @@
   {
     "name": "Another Meliodas [A Twisted World]",
     "image": "assets/images/[A Twisted World] Another Meliodas.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -4937,7 +5639,9 @@
   {
     "name": "Supreme God Odin [Almighty]",
     "image": "assets/images/[Almighty] Supreme God Odin.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown"
     ],
@@ -4951,7 +5655,9 @@
   {
     "name": "Mage Chandler [Archpriest of Despair]",
     "image": "assets/images/[Archpriest of Despair] Mage Chandler.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],
@@ -4965,7 +5671,9 @@
   {
     "name": "Wanderer Thonar [Battle-Hardened Mercenary]",
     "image": "assets/images/[Battle-Hardened Mercenary] Wanderer Thonar.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -4979,7 +5687,9 @@
   {
     "name": "Youngest Princess Tioreh [Fairy King's Daughter]",
     "image": "assets/images/[Fairy King's Daughter] Youngest Princess Tioreh.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy",
       "giant"
@@ -4994,7 +5704,9 @@
   {
     "name": "Young Knight Lancelot [Free Wind]",
     "image": "assets/images/[Free Wind] Young Knight Lancelot.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human",
       "fairy"
@@ -5009,7 +5721,9 @@
   {
     "name": "Knight of the Sun Gawain [Gold-Colored Magic]",
     "image": "assets/images/[Gold-Colored Magic] Knight of the Sun Gawain.png",
-    "grade": "ur",
+    "grades": [
+      "ur"
+    ],
     "races": [
       "unknown"
     ],
@@ -5023,7 +5737,9 @@
   {
     "name": "Hermit Gowther [Legendary Sinner]",
     "image": "assets/images/[Legendary Sinner] Hermit Gowther.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -5037,7 +5753,9 @@
   {
     "name": "God of Observation Heimdallr [Omniscient Watcher]",
     "image": "assets/images/[Omniscient Watcher] God of Observation Heimdallr.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -5051,7 +5769,9 @@
   {
     "name": "Goddess of Beauty Freyja [Queen of Abundance]",
     "image": "assets/images/[Queen of Abundance] Goddess of Beauty Freyja.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown",
       "goddess"
@@ -5066,7 +5786,9 @@
   {
     "name": "Freezing Witch Emilia [Re:ZERO]",
     "image": "assets/images/[ReZero] Freezing Witch Emilia.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -5080,7 +5802,9 @@
   {
     "name": "Subaru & Beatrice [Re:ZERO]",
     "image": "assets/images/[ReZero] Subaru & Beatrice.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human",
       "fairy"
@@ -5096,7 +5820,9 @@
   {
     "name": "Sun Princess Priscilla [Re:ZERO]",
     "image": "assets/images/[ReZero] Sun Princess Priscilla.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -5110,7 +5836,9 @@
   {
     "name": "Cleaner Enjin [Team Akuta]",
     "image": "assets/images/[Team Akuta] Cleaner Enjin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -5124,7 +5852,9 @@
   {
     "name": "Cleaner Riyo [Team Akuta]",
     "image": "assets/images/[Team Akuta] Cleaner Riyo.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -5138,7 +5868,9 @@
   {
     "name": "Cleaner Rudo [Team Akuta]",
     "image": "assets/images/[Team Akuta] Cleaner Rudo.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -5152,7 +5884,9 @@
   {
     "name": "Cleaner Zanka [Team Akuta]",
     "image": "assets/images/[Team Akuta] Cleaner Zanka.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -5166,7 +5900,9 @@
   {
     "name": "Fairy King Harlequin [The Grizzly Sin of Sloth]",
     "image": "assets/images/[The Grizzly Sin of Sloth] Fairy King Harlequin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "fairy"
     ],
@@ -5180,7 +5916,10 @@
   {
     "name": "Nemesis Meliodas [The Seven Deadly Sins]",
     "image": "assets/images/[The Seven Deadly Sins] Nemesis Meliodas.png",
-    "grade": "ur",
+    "grades": [
+      "ur",
+      "lr"
+    ],
     "races": [
       "demon"
     ],
@@ -5194,7 +5933,9 @@
   {
     "name": "Merlin the Daughter of Belialuin [Wave Researcher]",
     "image": "assets/images/[Wave Researcher] Merlin the Daughter of Belialuin.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "unknown"
     ],
@@ -5208,7 +5949,9 @@
   {
     "name": "Joker [The Phantoms]",
     "image": "assets/images/[The Phantoms] Joker.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human",
       "demon"
@@ -5223,7 +5966,9 @@
   {
     "name": "Mona [The Phantoms]",
     "image": "assets/images/[The Phantoms] Mona.png",
-    "grade": "sr",
+    "grades": [
+      "sr"
+    ],
     "races": [
       "unknown"
     ],
@@ -5237,7 +5982,9 @@
   {
     "name": "Violet [The Phantoms]",
     "image": "assets/images/[The Phantoms] Violet.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human",
       "goddess"
@@ -5252,7 +5999,9 @@
   {
     "name": "Queen [The Phantoms]",
     "image": "assets/images/[The Phantoms] Queen.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "human"
     ],
@@ -5266,7 +6015,9 @@
   {
     "name": "Highest-ranking Demon Cusack [The Prince's Master]",
     "image": "assets/images/[The Prince's Master] Highest-ranking Demon Cusack.png",
-    "grade": "ssr",
+    "grades": [
+      "ssr"
+    ],
     "races": [
       "demon"
     ],

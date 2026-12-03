@@ -26,9 +26,17 @@ export function renderFilters() {
       input.name = groupName;
       input.value = option.value;
 
-      const icon = document.createElement('img');
-      icon.src = option.icon;
-      icon.alt = option.label;
+      let icon;
+      if (option.icon) {
+        icon = document.createElement('img');
+        icon.src = option.icon;
+        icon.alt = option.label;
+      } else {
+        // Sin imagen: mostramos el texto en una insignia
+        icon = document.createElement('span');
+        icon.className = 'filter-badge';
+        icon.textContent = option.label;
+      }
 
       label.append(input, icon);
 

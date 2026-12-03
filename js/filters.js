@@ -14,6 +14,9 @@ export const FILTER_GROUPS = {
     { value: 'ssr', icon: ICONS + 'ssr.png', label: 'SSR' },
     { value: 'sr',  icon: ICONS + 'sr.png',  label: 'SR' },
     { value: 'r',   icon: ICONS + 'r.png',   label: 'R' },
+    // LR = "tiene evolución a LR". Sin ícono, se muestra el texto "LR".
+    // Si tienes una imagen, cambia null por: ICONS + 'lr.png'
+    { value: 'lr',  icon: null,              label: 'LR' },
   ],
   race: [
     { value: 'human',   icon: ICONS + 'race_human.png',   label: 'Human' },
@@ -32,7 +35,7 @@ export const FILTER_GROUPS = {
   ],
 };
 
-// Un filtro activo se ve así: { grade: ['ur','ssr'], race: ['fairy'], attribute: [] }
+// Un filtro activo se ve así: { grade: ['ur','lr'], race: ['fairy'], attribute: [] }
 
 // El JSON escribe "darkness" pero el ícono se llama "dark". Unificamos aquí.
 function normalizeAttribute(value) {
@@ -41,8 +44,17 @@ function normalizeAttribute(value) {
 
 // ¿Este personaje cumple el filtro?
 export function matchesFilters(character, filters) {
+  // Rarezas del personaje. Ej.: ["ssr"] o ["ur", "lr"] (si tiene evolución a LR)
+  const grades = character.grades;
+  // LR funciona como un "extra": se combina con las demás rarezas marcadas.
+  //   UR + LR  -> personajes UR que tienen LR
+  //   SSR + UR -> personajes SSR o UR
+  //   LR solo  -> todos los que tienen LR
+  const baseSelected = filters.grade.filter((g) => g !== 'lr');
+  const wantsLr = filters.grade.includes('lr');
   const gradeOk =
-    filters.grade.length === 0 || filters.grade.includes(character.grade);
+    (baseSelected.length === 0 || grades.some((g) => baseSelected.includes(g))) &&
+    (!wantsLr || grades.includes('lr'));
 
   const raceOk =
     filters.race.length === 0 ||
