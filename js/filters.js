@@ -14,9 +14,8 @@ export const FILTER_GROUPS = {
     { value: 'ssr', icon: ICONS + 'ssr.png', label: 'SSR' },
     { value: 'sr',  icon: ICONS + 'sr.png',  label: 'SR' },
     { value: 'r',   icon: ICONS + 'r.png',   label: 'R' },
-    // LR = "tiene evolución a LR". Sin ícono, se muestra el texto "LR".
-    // Si tienes una imagen, cambia null por: ICONS + 'lr.png'
-    { value: 'lr',  icon: null,              label: 'LR' },
+    // LR = "tiene evolución a LR"
+    { value: 'lr',  icon: ICONS + 'lr.png',  label: 'LR' },
   ],
   race: [
     { value: 'human',   icon: ICONS + 'race_human.png',   label: 'Human' },

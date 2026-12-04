@@ -1698,7 +1698,7 @@
     ]
   },
   {
-    "name": "Ellatte Celestial [Pure Justice]",
+    "name": "Celestial Ellatte [Pure Justice]",
     "image": "assets/images/[Pure Justice] Celestial Ellatte.png",
     "grades": [
       "ssr",
@@ -1713,7 +1713,7 @@
     "baseNames": [
       "Ellatte"
     ],
-    "lrImage": "assets/images/[Pure Justice] Celestial Ellate LR.png"
+    "lrImage": "assets/images/[Pure Justice] Celestial Ellatte LR.png"
   },
   {
     "name": "Emilia Ruler Candidate [ReZero]",
@@ -2384,10 +2384,11 @@
     ]
   },
   {
-    "name": "Gowther Hijack [Complications]",
+    "name": "Hijack Gowther [Restored Emotions]",
     "image": "assets/images/[Complications] Hijack Gowther.png",
     "grades": [
-      "ssr"
+      "ssr",
+      "lr"
     ],
     "races": [
       "unknown"
@@ -2397,7 +2398,8 @@
     ],
     "baseNames": [
       "Gowther"
-    ]
+    ],
+    "lrImage": "assets/images/[Restored Emotions] Hijack Gowther LR.png"
   },
   {
     "name": "Gowther [Wandering Knight]",
@@ -2679,7 +2681,7 @@
     ]
   },
   {
-    "name": "Helbram [Reincarnation of Revenge]",
+    "name": "Fairy Helbram [Reincarnation of Revenge]",
     "image": "assets/images/[Reincarnation of Revenge] Helbram.png",
     "grades": [
       "ssr",
@@ -3525,7 +3527,7 @@
     ]
   },
   {
-    "name": "Ludociel Oath of Light [Advent of Flash]",
+    "name": "Covenant of Light Ludociel [Advent of Flash]",
     "image": "assets/images/[Advent of Flash] Oath of Light Ludociel.png",
     "grades": [
       "ssr",
@@ -4013,10 +4015,11 @@
     ]
   },
   {
-    "name": "Merlin Daughter of Belialuin [Blessings of Gods]",
+    "name": "Merlin the Daughter of Belialuin [Divine Protection]",
     "image": "assets/images/[Blessings of Gods] Daughter of Belialuin Merlin.png",
     "grades": [
-      "ssr"
+      "ssr",
+      "lr"
     ],
     "races": [
       "unknown"
@@ -4026,7 +4029,8 @@
     ],
     "baseNames": [
       "Merlin"
-    ]
+    ],
+    "lrImage": "assets/images/[Divine Protection] Merlin the Daughter of Belialuin LR.png"
   },
   {
     "name": "Merlin Great Mage [Infinity]",
@@ -4467,7 +4471,7 @@
     ]
   },
   {
-    "name": "Reinhard Sword Saint [ReZero]",
+    "name": "The Master Swordsman Reinhard [ReZero]",
     "image": "assets/images/[ReZero] Sword Saint Reinhard.png",
     "grades": [
       "ssr",
@@ -4501,7 +4505,7 @@
     ]
   },
   {
-    "name": "Rimuru Tempest [Octagram]",
+    "name": "Demon Lord Rimuru Tempest [Octagram]",
     "image": "assets/images/[Octagram] Rimuru Tempest.png",
     "grades": [
       "ssr",

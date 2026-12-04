@@ -29,10 +29,9 @@ function currentPool() {
   );
 }
 
-// "Misma carta" = mismo personaje Y misma imagen. Así la versión normal y la
-// LR de un personaje cuentan como cartas distintas (puedes tener una en un
-// slot y la otra en el comodín).
-const sameCard = (a, b) => !!a && !!b && a.id === b.id && a.image === b.image;
+// "Misma carta" = mismo personaje, sea su versión normal o su versión LR.
+// Si una está en el equipo, la otra no puede salir en el comodín (ni al revés).
+const sameCard = (a, b) => !!a && !!b && a.id === b.id;
 
 function refresh() {
   renderTeam(state, { onReroll: rerollSlot });
