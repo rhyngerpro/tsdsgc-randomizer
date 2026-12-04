@@ -19,9 +19,20 @@ const state = {
 let allCharacters = [];
 
 // Personajes que cumplen los filtros AHORA (los filtros se leen al sortear).
+// Si el filtro LR está activado, los personajes que tienen imagen LR
+// se muestran con esa imagen en lugar de la normal.
 function currentPool() {
-  return applyFilters(allCharacters, readFilters());
+  const filters = readFilters();
+  const showLr = filters.grade.includes('lr');
+  return applyFilters(allCharacters, filters).map((c) =>
+    showLr && c.lrImage ? { ...c, image: c.lrImage } : c
+  );
 }
+
+// "Misma carta" = mismo personaje Y misma imagen. Así la versión normal y la
+// LR de un personaje cuentan como cartas distintas (puedes tener una en un
+// slot y la otra en el comodín).
+const sameCard = (a, b) => !!a && !!b && a.id === b.id && a.image === b.image;
 
 function refresh() {
   renderTeam(state, { onReroll: rerollSlot });
@@ -37,7 +48,7 @@ function refresh() {
 // Botón "Select/Change squad": sortea los 4 slots a la vez.
 // No repite personajes entre sí. Solo evita la carta exacta del comodín.
 function drawSquad() {
-  const pool = currentPool().filter((c) => c.id !== state.wildcard?.id);
+  const pool = currentPool().filter((c) => !sameCard(c, state.wildcard));
   const drawn = drawMany(pool, 4);
 
   // Si salieron menos de 4, los slots restantes quedan vacíos (null)
@@ -59,9 +70,8 @@ function drawSquad() {
 // Botón "Select/Change character": sortea solo el comodín.
 // Puede compartir nombre base con un slot, pero no ser la misma carta.
 function drawWildcard() {
-  const slotIds = state.slots.map((c) => c?.id);
   const pool = currentPool().filter(
-    (c) => c.id !== state.wildcard?.id && !slotIds.includes(c.id)
+    (c) => !sameCard(c, state.wildcard) && !state.slots.some((s) => sameCard(c, s))
   );
   const picked = drawOne(pool);
 
@@ -82,7 +92,7 @@ function rerollSlot(index) {
   const current = state.slots[index];
 
   const pool = currentPool().filter(
-    (c) => c.id !== current?.id && c.id !== state.wildcard?.id
+    (c) => !sameCard(c, current) && !sameCard(c, state.wildcard)
   );
   const picked = drawOne(pool, others);
 
