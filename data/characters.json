@@ -841,7 +841,8 @@
     "name": "Derieri of Purity [The Ten Commandments]",
     "image": "assets/images/[The Ten Commandments] Derieri of Purity.png",
     "grades": [
-      "ssr"
+      "ssr",
+      "lr"
     ],
     "races": [
       "demon"
@@ -851,7 +852,8 @@
     ],
     "baseNames": [
       "Derieri"
-    ]
+    ],
+    "lrImage": "assets/images/[The Ten Commandments] Derieri of Purity LR.png"
   },
   {
     "name": "Derieri of Purity [Elite Demon]",
@@ -3543,6 +3545,22 @@
       "Ludociel"
     ],
     "lrImage": "assets/images/[Advent of Flash] Covenant of Light Ludociel LR.png"
+  },
+  {
+    "name": "Covenant of Light Ludociel [Envoy of the Holy Night]",
+    "image": "assets/images/[Envoy of the Holy Night] Covenant of Light Ludociel.png",
+    "grades": [
+      "ssr"
+    ],
+    "races": [
+      "goddess"
+    ],
+    "attributes": [
+      "hp"
+    ],
+    "baseNames": [
+      "Ludociel"
+    ]
   },
   {
     "name": "Covenant of Light Ludociel [Summer Mirage]",

@@ -4,7 +4,7 @@
 // {
 //   "name": "Meliodas Lostvayne [Light of the Holy War]",
 //   "image": "assets/images/....png",
-//   "grade": "ssr",                      // ur | ssr | sr | r   (un solo valor)
+//   "grade": "ssr",                      // ur | ssr | sr | r   (un solo valor, excepto LR) 
 //   "races": ["demon"],                  // puede tener varias
 //   "attributes": ["strength"],          // puede tener varios (ej. light + darkness)
 //   "baseNames": ["Meliodas"]            // el personaje "de fondo"; los duales tienen 2
