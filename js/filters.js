@@ -44,16 +44,14 @@ function normalizeAttribute(value) {
 // ¿Este personaje cumple el filtro?
 export function matchesFilters(character, filters) {
   // Rarezas del personaje. Ej.: ["ssr"] o ["ur", "lr"] (si tiene evolución a LR)
-  const grades = character.grades;
-  // LR funciona como un "extra": se combina con las demás rarezas marcadas.
-  //   UR + LR  -> personajes UR que tienen LR
-  //   SSR + UR -> personajes SSR o UR
-  //   LR solo  -> todos los que tienen LR
-  const baseSelected = filters.grade.filter((g) => g !== 'lr');
-  const wantsLr = filters.grade.includes('lr');
+  // Igual que las razas: basta cumplir UNA de las rarezas marcadas.
+  //   UR + LR       -> todos los UR y todos los que tienen LR
+  //   UR + SSR + LR -> todos los UR y SSR (los que tienen LR se muestran con su imagen LR)
+  //   LR solo       -> todos los que tienen LR
+  // El cambio de imagen a LR lo hace main.js cuando LR está marcado.
   const gradeOk =
-    (baseSelected.length === 0 || grades.some((g) => baseSelected.includes(g))) &&
-    (!wantsLr || grades.includes('lr'));
+    filters.grade.length === 0 ||
+    character.grades.some((g) => filters.grade.includes(g));
 
   const raceOk =
     filters.race.length === 0 ||
